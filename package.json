@@ -6,7 +6,7 @@
   "main": "index.html",
   "dependencies": {
     "connect": "^3.6.6",
-    "morgan": "^1.9.1",
+    "morgan": "^1.12.0",
     "serve-static": "^1.16.0"
   },
   "devDependencies": {},
